@@ -1,0 +1,26 @@
+procedure_code,procedure_name,category,standard_cost,avg_duration_min
+P001,Blood Test - Complete,Lab,800,15
+P002,ECG,Cardiology,1200,30
+P003,Chest X-Ray,Radiology,1500,20
+P004,CT Scan - Brain,Radiology,8000,45
+P005,MRI - Spine,Radiology,12000,60
+P006,Upper GI Endoscopy,Gastro,8000,30
+P007,Colonoscopy,Gastro,15000,45
+P008,Echocardiogram,Cardiology,3500,40
+P009,Knee Replacement Surgery,Orthopedics,180000,180
+P010,Cataract Surgery,Ophthalmology,45000,45
+P011,Appendectomy,Surgery,80000,90
+P012,Cesarean Section,Gynecology,60000,60
+P013,Dialysis,Nephrology,3500,240
+P014,Chemotherapy Session,Oncology,25000,180
+P015,Physiotherapy Session,Rehab,1200,45
+P016,Vaccination,Preventive,500,10
+P017,Dental Extraction,Dental,3000,30
+P018,Skin Biopsy,Dermatology,5000,30
+P019,Spinal Tap,Neurology,12000,45
+P020,Bronchoscopy,Pulmonology,15000,40
+P021,Angiography,Cardiology,25000,60
+P022,Thyroid Function Test,Lab,1500,15
+P023,Ultrasound - Abdomen,Radiology,2500,30
+P024,Tonsillectomy,ENT,35000,45
+P025,Root Canal Treatment,Dental,8000,60
